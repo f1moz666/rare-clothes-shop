@@ -27,7 +27,7 @@ header{display:flex;align-items:center;justify-content:space-between;padding:22p
 <div class="admin hidden" id="sellerAdmin"><div class="admin-head"><h2>Панель продавца</h2><button class="close" type="button" id="closeAdmin">Закрыть ✕</button>id="pCondition"><option>Новое</option><option>Отличное</option><option>Очень хорошее</option><option>Хорошее</option><option>Есть нюансы</option></select></div><div class="field full"><label for="pDescription">Описание и дефекты</label><textarea id="pDescription" placeholder="Замеры, состояние, комплект, нюансы..."></textarea></div><div class="field full"><label for="pPhoto">Фотография товара</label><input id="pPhoto" type="file" accept="image/*"><small style="color:var(--muted)">Изображение загрузится в Supabase Storage. До 5 МБ.</small></div></div><div class="admin-actions"><button class="btn" type="submit" id="saveProduct">Добавить товар</button><button class="secondary-btn" type="button" id="resetForm">Очистить форму</button></div><p class="status" id="formStatus" role="status"></p></form><div class="admin-list"><b>Товары в каталоге</b><div id="adminProducts"></div></div><div class="admin-actions"><button class="secondary-btn" id="logoutBtn" type="button">Выйти из аккаунта</button></div></div></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-// 1) Вставьте URL проекта и anon key из Supabase: Project Settings → API.
+// 1)  URL alert('JavaScript запустился'); и anon key из Supabase: Project Settings → API.
 const SUPABASE_URL = 'https://ojqvteqzprignymxmrpo.supabase.co';
 const SUPABASE_ANON_KEY = 'sb_publishable_gHkrT-4lKX0TM6phy83YJA_DP4yvZ9a';
 // 2) username продавца в Telegram без символа @.
